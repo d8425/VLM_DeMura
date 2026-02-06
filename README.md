@@ -1,0 +1,1 @@
+As the core decision-making engine for closed-loop product adjustment, VLM evaluates the regulation effects and optimizes algorithm parameters. This project achieves full-link integration covering decision-making, effect adjustment algorithms, upstream and downstream vendor interfaces, and power drive interfaces.
